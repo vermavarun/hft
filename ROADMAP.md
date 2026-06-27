@@ -19,12 +19,17 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 1.1.2.3 Electronic communication networks (ECNs)
   - [ ] 1.1.2.4 Multi-market trading and smart order routing
   - [ ] 1.1.2.5 Crypto exchanges (Binance, Coinbase, FTX architecture)
+  - [ ] 1.1.2.6 Tokenized securities and Real World Asset (RWA) markets
+  - [ ] 1.1.2.7 Decentralized exchanges (DEXs) vs centralized venues
 - [ ] 1.1.3 Market Microstructure
   - [ ] 1.1.3.1 Tick size and lot size
   - [ ] 1.1.3.2 Trading sessions and auction mechanisms
   - [ ] 1.1.3.3 Circuit breakers and trading halts
   - [ ] 1.1.3.4 Market fragmentation
   - [ ] 1.1.3.5 Latency arbitrage opportunities
+  - [ ] 1.1.3.6 Payment for order flow (PFOF) and internalization
+  - [ ] 1.1.3.7 Queue priority and position dynamics
+  - [ ] 1.1.3.8 Lit vs dark liquidity trade-offs
 
 ### 1.2 Trading Instruments
 - [ ] 1.2.1 Equities
@@ -48,6 +53,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 1.2.5.1 Bitcoin, Ethereum, and major altcoins
   - [ ] 1.2.5.2 DeFi protocols and DEX mechanics
   - [ ] 1.2.5.3 Stablecoins and wrapped assets
+  - [ ] 1.2.5.4 Perpetual futures and funding rate mechanics
+  - [ ] 1.2.5.5 Liquidity provider tokens and yield farming
 
 ### 1.3 Regulatory Framework
 - [ ] 1.3.1 US Regulations
@@ -55,6 +62,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 1.3.1.2 Regulation NMS (National Market System)
   - [ ] 1.3.1.3 Dodd-Frank Act implications
   - [ ] 1.3.1.4 FINRA rules for algorithmic trading
+  - [ ] 1.3.1.5 Consolidated Audit Trail (CAT) reporting requirements
+  - [ ] 1.3.1.6 T+1 settlement cycle implications for HFT
 - [ ] 1.3.2 European Regulations
   - [ ] 1.3.2.1 MiFID II/MiFIR requirements
   - [ ] 1.3.2.2 Market abuse regulations (MAR)
@@ -68,6 +77,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 1.3.4.2 Order-to-trade ratios
   - [ ] 1.3.4.3 Market manipulation detection
   - [ ] 1.3.4.4 Audit trails and record keeping
+  - [ ] 1.3.4.5 Spoofing detection and wash trading surveillance
+  - [ ] 1.3.4.6 Best execution obligations and TCA reporting
 
 ---
 
@@ -90,11 +101,16 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 2.1.3.3 ARIMA and GARCH models
   - [ ] 2.1.3.4 Cointegration and pairs trading
   - [ ] 2.1.3.5 Kalman filters for state estimation
+  - [ ] 2.1.3.6 High-frequency volatility estimators (Parkinson, Garman-Klass, realized variance, bipower variation)
+  - [ ] 2.1.3.7 Microstructure noise and noise-robust volatility estimation
+  - [ ] 2.1.3.8 Hawkes processes for order arrival modeling
 - [ ] 2.1.4 Stochastic Processes
   - [ ] 2.1.4.1 Random walks and Brownian motion
   - [ ] 2.1.4.2 Markov chains and processes
   - [ ] 2.1.4.3 Poisson processes for order arrival
   - [ ] 2.1.4.4 Jump diffusion models
+  - [ ] 2.1.4.5 Lévy processes for fat-tail modeling
+  - [ ] 2.1.4.6 Hawkes processes and self-exciting point processes
 
 ### 2.2 Quantitative Finance
 - [ ] 2.2.1 Asset Pricing Models
@@ -108,6 +124,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 2.2.2.3 Monte Carlo simulations
   - [ ] 2.2.2.4 Implied volatility and volatility surfaces
   - [ ] 2.2.2.5 Greeks calculation and hedging
+  - [ ] 2.2.2.6 Stochastic volatility models (Heston, SABR)
+  - [ ] 2.2.2.7 Rough volatility models (rough Bergomi)
+  - [ ] 2.2.2.8 Variance and volatility swaps
 - [ ] 2.2.3 Risk Metrics
   - [ ] 2.2.3.1 Value at Risk (VaR) - historical, parametric, Monte Carlo
   - [ ] 2.2.3.2 Conditional VaR (CVaR/Expected Shortfall)
@@ -133,6 +152,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
 - [ ] 2.4.3 Convex Optimization
 - [ ] 2.4.4 Dynamic Programming (optimal execution)
 - [ ] 2.4.5 Genetic Algorithms and Evolutionary Optimization
+- [ ] 2.4.6 Bayesian Optimization for hyperparameter tuning
+- [ ] 2.4.7 Optimal control theory (Hamilton-Jacobi-Bellman equation)
+- [ ] 2.4.8 Market impact and optimal liquidation (Almgren-Chriss, Gatheral)
 
 ---
 
@@ -147,6 +169,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 3.1.1.5 Generators and iterators
   - [ ] 3.1.1.6 Multithreading and multiprocessing
   - [ ] 3.1.1.7 Asyncio for concurrent operations
+  - [ ] 3.1.1.8 GIL limitations and workarounds for HFT
+  - [ ] 3.1.1.9 Memory management and profiling (tracemalloc, objgraph)
 - [ ] 3.1.2 Scientific Computing
   - [ ] 3.1.2.1 NumPy (arrays, vectorization, broadcasting)
   - [ ] 3.1.2.2 Pandas (DataFrames, time series, groupby operations)
@@ -169,6 +193,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 3.1.5.3 QuantLib for derivatives pricing
   - [ ] 3.1.5.4 PyAlgoTrade for algorithmic trading
   - [ ] 3.1.5.5 CCXT for cryptocurrency exchange APIs
+  - [ ] 3.1.5.6 Nautilus Trader for high-performance backtesting
+  - [ ] 3.1.5.7 Vectorbt for vectorized backtesting
 
 ### 3.2 C++ (for ultra-low latency)
 - [ ] 3.2.1 Core C++
@@ -177,6 +203,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 3.2.1.3 RAII and smart pointers
   - [ ] 3.2.1.4 Move semantics and perfect forwarding
   - [ ] 3.2.1.5 Compile-time optimization techniques
+  - [ ] 3.2.1.6 C++23 features (std::expected, std::mdspan, deducing this)
+  - [ ] 3.2.1.7 Undefined behavior and its optimization implications
+  - [ ] 3.2.1.8 Compiler intrinsics and __builtin hints
 - [ ] 3.2.2 Performance Optimization
   - [ ] 3.2.2.1 Memory alignment and cache optimization
   - [ ] 3.2.2.2 CPU cache hierarchy (L1, L2, L3)
@@ -184,16 +213,26 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 3.2.2.4 SIMD instructions (SSE, AVX)
   - [ ] 3.2.2.5 Lock-free data structures
   - [ ] 3.2.2.6 Memory pools and custom allocators
+  - [ ] 3.2.2.7 Huge pages and TLB miss optimization
+  - [ ] 3.2.2.8 False sharing avoidance (cache-line alignment)
+  - [ ] 3.2.2.9 Branchless programming techniques
+  - [ ] 3.2.2.10 Profile-guided optimization (PGO) and LTO
 - [ ] 3.2.3 Concurrency
   - [ ] 3.2.3.1 std::thread and thread management
   - [ ] 3.2.3.2 Mutexes, condition variables, and atomics
   - [ ] 3.2.3.3 Lock-free queues (SPSC, MPMC)
   - [ ] 3.2.3.4 Thread affinity and CPU pinning
+  - [ ] 3.2.3.5 C++20 coroutines for asynchronous I/O
+  - [ ] 3.2.3.6 Memory ordering and the C++ memory model (happens-before)
+  - [ ] 3.2.3.7 Hazard pointers and RCU (Read-Copy-Update)
 - [ ] 3.2.4 Libraries
   - [ ] 3.2.4.1 Boost (especially Boost.Asio for networking)
   - [ ] 3.2.4.2 QuickFIX for FIX protocol
   - [ ] 3.2.4.3 Eigen for linear algebra
   - [ ] 3.2.4.4 FlatBuffers/Cap'n Proto for serialization
+  - [ ] 3.2.4.5 spdlog for low-latency async logging
+  - [ ] 3.2.4.6 nanomsg/NNG for fast messaging
+  - [ ] 3.2.4.7 Intel TBB for parallel algorithms
 
 ### 3.3 q/kdb+ (time-series database)
 - [ ] 3.3.1 q Language Fundamentals
@@ -242,6 +281,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 3.4.2.1 Memory safety without garbage collection
   - [ ] 3.4.2.2 Zero-cost abstractions
   - [ ] 3.4.2.3 Fearless concurrency
+  - [ ] 3.4.2.4 Tokio async runtime and performance profiling
+  - [ ] 3.4.2.5 crossbeam for lock-free data structures
+  - [ ] 3.4.2.6 SIMD in Rust (std::arch intrinsics)
 - [ ] 3.4.3 SQL
   - [ ] 3.4.3.1 PostgreSQL with TimescaleDB extension
   - [ ] 3.4.3.2 ClickHouse for analytical queries
@@ -249,6 +291,12 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
 - [ ] 3.4.4 Scripting
   - [ ] 3.4.4.1 Bash for automation
   - [ ] 3.4.4.2 PowerShell for Windows environments
+- [ ] 3.4.5 Python Performance
+  - [ ] 3.4.5.1 Cython for C-speed Python extensions
+  - [ ] 3.4.5.2 Numba for JIT compilation of numerical code
+  - [ ] 3.4.5.3 PyO3 for Rust-backed Python extensions
+  - [ ] 3.4.5.4 ctypes and cffi for C library integration
+  - [ ] 3.4.5.5 Polars for high-performance DataFrames
 
 ---
 
@@ -261,18 +309,27 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 4.1.1.3 Kernel bypass techniques (DPDK, OpenOnload)
   - [ ] 4.1.1.4 RDMA (Remote Direct Memory Access)
   - [ ] 4.1.1.5 InfiniBand vs Ethernet
+  - [ ] 4.1.1.6 TCP socket tuning (TCP_NODELAY, SO_BUSY_POLL, receive buffer sizing)
+  - [ ] 4.1.1.7 Busy-polling and interrupt coalescing
+  - [ ] 4.1.1.8 Kernel-bypass user-space networking (DPDK architecture deep-dive)
 - [ ] 4.1.2 Market Data Protocols
   - [ ] 4.1.2.1 FIX (Financial Information eXchange) protocol
   - [ ] 4.1.2.2 FAST (FIX Adapted for Streaming)
   - [ ] 4.1.2.3 ITCH (NASDAQ TotalView)
   - [ ] 4.1.2.4 OUCH for order entry
   - [ ] 4.1.2.5 Binary protocols (SBE - Simple Binary Encoding)
+  - [ ] 4.1.2.6 MoldUDP64 for NASDAQ data dissemination
+  - [ ] 4.1.2.7 FIXP (FIX Performance) binary session layer
+  - [ ] 4.1.2.8 CME MDP3 (Market Data Platform) protocol
 - [ ] 4.1.3 Network Optimization
   - [ ] 4.1.3.1 Network topology and switch configuration
   - [ ] 4.1.3.2 Direct market access (DMA) vs sponsored access
   - [ ] 4.1.3.3 Co-location strategies
   - [ ] 4.1.3.4 Microwave and laser networks
   - [ ] 4.1.3.5 Network monitoring and diagnostics
+  - [ ] 4.1.3.6 Microwave and millimeter-wave networks (Chicago-NJ, London-Frankfurt)
+  - [ ] 4.1.3.7 Precision Time Protocol (PTP/IEEE 1588) and hardware timestamping
+  - [ ] 4.1.3.8 Cross-connect and meet-me-room (MMR) infrastructure
 
 ### 4.2 Hardware & System Architecture
 - [ ] 4.2.1 Hardware Selection
@@ -281,6 +338,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 4.2.1.3 Network interface cards (NICs) - Solarflare, Mellanox
   - [ ] 4.2.1.4 FPGA acceleration for ultra-low latency
   - [ ] 4.2.1.5 GPU computing for parallel processing
+  - [ ] 4.2.1.6 Smart NICs and P4 programmable data planes
+  - [ ] 4.2.1.7 ASIC chips for deterministic latency
+  - [ ] 4.2.1.8 Kernel-bypass NICs (Solarflare SFN8000, Xilinx Alveo)
 - [ ] 4.2.2 Operating System Tuning
   - [ ] 4.2.2.1 Linux kernel optimization (low-latency kernel)
   - [ ] 4.2.2.2 CPU affinity and isolation (isolcpus)
@@ -288,6 +348,10 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 4.2.2.4 Huge pages configuration
   - [ ] 4.2.2.5 Real-time scheduling (SCHED_FIFO, SCHED_RR)
   - [ ] 4.2.2.6 Disabling power management features
+  - [ ] 4.2.2.7 BIOS tuning (C-states, P-states, turbo boost, hyper-threading)
+  - [ ] 4.2.2.8 NUMA-aware memory allocation (numactl, libnuma)
+  - [ ] 4.2.2.9 Transparent huge pages (THP) disable for predictable latency
+  - [ ] 4.2.2.10 grub isolcpus and nohz_full for dedicated cores
 - [ ] 4.2.3 System Monitoring
   - [ ] 4.2.3.1 Latency measurement tools (timestamping)
   - [ ] 4.2.3.2 Performance counters (perf, VTune)
@@ -319,6 +383,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 4.4.1.3 Risk management engine
   - [ ] 4.4.1.4 Position tracking and P&L calculation
   - [ ] 4.4.1.5 Smart order router (SOR)
+  - [ ] 4.4.1.6 Market data handler (feed handler) design
+  - [ ] 4.4.1.7 Consolidated order book (aggregated multi-venue)
+  - [ ] 4.4.1.8 Drop-copy and give-up mechanisms
 - [ ] 4.4.2 System Design Patterns
   - [ ] 4.4.2.1 Microservices architecture
   - [ ] 4.4.2.2 Event-driven architecture
@@ -351,6 +418,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 5.1.3.2 Order book imbalance signals
   - [ ] 5.1.3.3 Toxic flow detection
   - [ ] 5.1.3.4 Queue position optimization
+  - [ ] 5.1.3.5 Reinforcement learning for market making (RL-MM)
+  - [ ] 5.1.3.6 Fill probability and adverse selection models
+  - [ ] 5.1.3.7 Crypto-specific market making (24/7 ops, funding rates)
 
 ### 5.2 Arbitrage Strategies
 - [ ] 5.2.1 Statistical Arbitrage
@@ -368,6 +438,11 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 5.2.3.2 Conversion and reversal strategies
   - [ ] 5.2.3.3 Box spreads
   - [ ] 5.2.3.4 Volatility arbitrage
+  - [ ] 5.2.4 Crypto Arbitrage
+    - [ ] 5.2.4.1 Funding rate arbitrage (perp-spot)
+    - [ ] 5.2.4.2 Cross-exchange crypto arbitrage
+    - [ ] 5.2.4.3 CEX-DEX arbitrage
+    - [ ] 5.2.4.4 Basis trading in crypto
 
 ### 5.3 Momentum & Trend Strategies
 - [ ] 5.3.1 Micro-Momentum
@@ -423,6 +498,12 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 5.5.4.2 Anomaly detection for market events
   - [ ] 5.5.4.3 Natural Language Processing (NLP) for news
   - [ ] 5.5.4.4 Sentiment analysis from social media
+  - [ ] 5.5.5 Large Language Model (LLM) Strategies
+    - [ ] 5.5.5.1 LLM for news event classification and routing
+    - [ ] 5.5.5.2 Earnings call transcript analysis
+    - [ ] 5.5.5.3 Central bank communication parsing (Fed minutes, ECB)
+    - [ ] 5.5.5.4 Real-time macro signal extraction
+    - [ ] 5.5.5.5 Fine-tuning LLMs on financial text
 
 ### 5.6 Signal Generation
 - [ ] 5.6.1 Microstructure Signals
@@ -430,6 +511,9 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 5.6.1.2 Bid-ask spread dynamics
   - [ ] 5.6.1.3 Trade flow toxicity
   - [ ] 5.6.1.4 Quote intensity
+  - [ ] 5.6.1.5 Fill probability and queue position modeling
+  - [ ] 5.6.1.6 Volume clock vs time clock sampling
+  - [ ] 5.6.1.7 Information ratio of microstructure signals
 - [ ] 5.6.2 Multi-Asset Signals
   - [ ] 5.6.2.1 Cross-asset correlations
   - [ ] 5.6.2.2 Leading/lagging relationships
@@ -439,6 +523,10 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 5.6.3.2 Social media signals
   - [ ] 5.6.3.3 Satellite imagery
   - [ ] 5.6.3.4 Web scraping data
+  - [ ] 5.6.3.5 Options flow and dark pool print signals
+  - [ ] 5.6.3.6 ESG scores and sustainability data
+  - [ ] 5.6.3.7 Credit card transaction data
+  - [ ] 5.6.3.8 Macro economic nowcasting signals
 
 ---
 
@@ -459,6 +547,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 6.1.3.1 Order rate limits
   - [ ] 6.1.3.2 Cancel rate monitoring
   - [ ] 6.1.3.3 Order-to-trade ratio compliance
+  - [ ] 6.1.3.4 Latency budget enforcement per component
+  - [ ] 6.1.3.5 Hot-path vs cold-path separation in risk checks
 
 ### 6.2 Real-Time Risk Monitoring
 - [ ] 6.2.1 P&L Tracking
@@ -504,6 +594,11 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 6.4.3.2 Encryption (TLS, at-rest)
   - [ ] 6.4.3.3 Intrusion detection
   - [ ] 6.4.3.4 DDoS protection
+  - [ ] 6.4.4 Model Risk Management
+    - [ ] 6.4.4.1 Model validation and independent review
+    - [ ] 6.4.4.2 Model drift detection and retraining triggers
+    - [ ] 6.4.4.3 Regime change detection and strategy suspension
+    - [ ] 6.4.4.4 Sensitivity analysis and scenario-based stress testing
 
 ---
 
@@ -526,6 +621,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 7.1.3.3 Transaction costs inclusion
   - [ ] 7.1.3.4 Market impact modeling
   - [ ] 7.1.3.5 Slippage assumptions
+  - [ ] 7.1.3.6 Quote-stuffing and speed bump simulation
+  - [ ] 7.1.3.7 Regime-aware backtesting (bull/bear/high vol periods)
 
 ### 7.2 Walk-Forward Analysis
 - [ ] 7.2.1 In-sample vs out-of-sample testing
@@ -625,6 +722,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 9.1.2.2 Order matching engines
   - [ ] 9.1.2.3 Risk checks in FPGA
   - [ ] 9.1.2.4 Latency: sub-microsecond execution
+  - [ ] 9.1.2.5 OpenCL and FPGA integration with host systems
+  - [ ] 9.1.2.6 Xilinx Vitis and Intel OpenVINO for FPGA development
 
 ### 9.2 AI & Deep Learning for HFT
 - [ ] 9.2.1 Advanced Neural Networks
@@ -638,6 +737,11 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 9.2.3.1 SHAP values for feature importance
   - [ ] 9.2.3.2 LIME for local interpretability
   - [ ] 9.2.3.3 Attention visualization
+  - [ ] 9.2.4 LLMs in Production Trading
+    - [ ] 9.2.4.1 Low-latency inference optimization (quantization, ONNX Runtime)
+    - [ ] 9.2.4.2 RAG (Retrieval-Augmented Generation) for market context
+    - [ ] 9.2.4.3 Agentic AI for trade decision frameworks
+    - [ ] 9.2.4.4 On-premise vs cloud LLM deployment for latency constraints
 
 ### 9.3 Blockchain & DeFi
 - [ ] 9.3.1 Smart Contract Trading
@@ -665,6 +769,22 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
 - [ ] 9.5.3 Quote Stuffing
 - [ ] 9.5.4 Compliance Monitoring
 
+### 9.6 Cloud and Hybrid HFT
+- [ ] 9.6.1 AWS/GCP/Azure co-location vs on-premise trade-offs
+- [ ] 9.6.2 Cloud-native market data pipelines (Kinesis, Pub/Sub)
+- [ ] 9.6.3 Elastic compute for backtesting (spot instances, preemptible VMs)
+- [ ] 9.6.4 GPU clusters in cloud for ML model training
+- [ ] 9.6.5 Hybrid architecture: on-prem execution, cloud research
+- [ ] 9.6.6 Latency benchmarking across cloud regions
+
+### 9.7 Distributed Systems for HFT
+- [ ] 9.7.1 Consistent hashing and partition tolerance
+- [ ] 9.7.2 Consensus algorithms (Raft, Paxos) for state replication
+- [ ] 9.7.3 Event sourcing and CQRS patterns
+- [ ] 9.7.4 Chronicle Map and off-heap shared memory
+- [ ] 9.7.5 Aeron for ultra-low latency messaging
+- [ ] 9.7.6 LMAX Disruptor architecture deep-dive
+
 ---
 
 ## 10. Practical Projects & Learning Path
@@ -691,6 +811,10 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
 - [ ] 10.3.4 Create reinforcement learning agent for order execution
 - [ ] 10.3.5 Implement FPGA-based market data parser
 - [ ] 10.3.6 Deploy a production-grade system with monitoring
+- [ ] 10.3.7 Build a crypto market-making bot on a testnet
+- [ ] 10.3.8 Implement a full order book in C++ (price-level data structure)
+- [ ] 10.3.9 Build a Hawkes process model for order arrival prediction
+- [ ] 10.3.10 Develop an RL agent for optimal execution (Almgren-Chriss RL)
 
 ### 10.4 Learning Resources
 - [ ] 10.4.1 Books
@@ -702,12 +826,19 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 10.4.1.6 "Dark Pools" by Scott Patterson
   - [ ] 10.4.1.7 "Q for Mortals" by Jeffry Borror (kdb+)
   - [ ] 10.4.1.8 "Market Microstructure in Practice" by Lehalle & Laruelle
+  - [ ] 10.4.1.9 "Advances in Financial Machine Learning" by Marcos Lopez de Prado
+  - [ ] 10.4.1.10 "The Science of Algorithmic Trading and Portfolio Management" by Kissell
+  - [ ] 10.4.1.11 "Optimal High Frequency Trading" by Gueant (free online)
+  - [ ] 10.4.1.12 "C++ High Performance" by Andrei Alexandrescu et al.
 - [ ] 10.4.2 Online Courses
   - [ ] 10.4.2.1 Coursera: Machine Learning for Trading (Georgia Tech)
   - [ ] 10.4.2.2 Udacity: AI for Trading Nanodegree
   - [ ] 10.4.2.3 QuantInsti: EPAT (Executive Programme in Algorithmic Trading)
   - [ ] 10.4.2.4 KX Academy: kdb+ courses
   - [ ] 10.4.2.5 MIT OpenCourseWare: Financial Engineering
+  - [ ] 10.4.2.6 Grokking the Low Latency Interview (various online resources)
+  - [ ] 10.4.2.7 QuantLib tutorials and documentation
+  - [ ] 10.4.2.8 Jane Street's ICFP and competitive programming resources
 - [ ] 10.4.3 Communities & Forums
   - [ ] 10.4.3.1 QuantConnect community
   - [ ] 10.4.3.2 Quantopian (archived resources)
@@ -720,6 +851,8 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 10.4.4.2 SSRN (Social Science Research Network)
   - [ ] 10.4.4.3 Journal of Trading
   - [ ] 10.4.4.4 Journal of Portfolio Management
+  - [ ] 10.4.4.5 "High Frequency Trading: A Practical Guide" (various HFT firms' white papers)
+  - [ ] 10.4.4.6 Citadel Securities, Virtu, and IMC publicly available research
 
 ### 10.5 Certifications & Credentials
 - [ ] 10.5.1 CQF (Certificate in Quantitative Finance)
@@ -734,12 +867,16 @@ A comprehensive guide to becoming an expert in high-frequency trading, covering 
   - [ ] 10.6.1.2 Market makers (Virtu, Flow Traders, IMC)
   - [ ] 10.6.1.3 Hedge funds (Renaissance Technologies, DE Shaw)
   - [ ] 10.6.1.4 Investment banks (Goldman Sachs, Morgan Stanley)
+  - [ ] 10.6.1.5 Crypto trading firms (Jump Trading, Cumberland, Wintermute)
+  - [ ] 10.6.1.6 Specialist ETF/index market makers (Optiver, Susquehanna)
 - [ ] 10.6.2 Roles
   - [ ] 10.6.2.1 Quantitative Trader
   - [ ] 10.6.2.2 Quantitative Developer
   - [ ] 10.6.2.3 Quantitative Researcher
   - [ ] 10.6.2.4 Trading Systems Engineer
   - [ ] 10.6.2.5 Market Data Analyst
+  - [ ] 10.6.2.6 FPGA/Hardware Engineer
+  - [ ] 10.6.2.7 Crypto/DeFi Quant
 
 ---
 
